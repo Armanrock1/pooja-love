@@ -1,0 +1,113 @@
+02.24 12:01 AM
+Index html
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pooja ❤️</title>
+<style>
+body {
+  margin:0;
+  padding:0;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  text-align:center;
+  font-family: 'Segoe UI', sans-serif;
+  color:white;
+  overflow:hidden;
+}
+
+h1 {
+  margin-top:60px;
+  font-size:32px;
+  animation: fadeIn 3s ease-in-out;
+}
+
+p {
+  font-size:18px;
+  margin:20px;
+  line-height:28px;
+  animation: fadeIn 5s ease-in-out;
+}
+
+button {
+  padding:12px 25px;
+  font-size:18px;
+  border:none;
+  background:white;
+  color:#ff4d6d;
+  border-radius:30px;
+  cursor:pointer;
+  margin-top:20px;
+  transition:0.3s;
+}
+
+button:hover {
+  background:#ffe0e9;
+  transform:scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+/* Floating Hearts */
+.heart {
+  position: absolute;
+  bottom: -10px;
+  color: white;
+  font-size: 20px;
+  animation: float 8s linear infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(0); opacity:1;}
+  100% {transform: translateY(-800px); opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>हाय Pooja… कहाँ गयी वो बातें… वो मीठी-मीठी सी बातें…</h1>
+
+<p>
+Pooja…<br>
+तुम्हारी हँसी आज भी कानों में गूंजती है,<br>
+तुम्हारी बातें आज भी दिल को सुकून देती हैं।<br><br>
+वो रातों की लंबी बातें…<br>
+वो छोटी-छोटी नोकझोंक…<br>
+सब कुछ याद है मुझे… <br><br>
+बस एक कमी है…<br>
+तुम साथ नहीं हो…
+</p>
+
+<button onclick="showMessage()">Pooja… अगर तुम्हें भी याद आती हैं…</button>
+
+<!-- Background Music (Replace link with your song) -->
+<audio autoplay loop>
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav" type="audio/mpeg">
+</audio>
+
+<script>
+function showMessage() {
+  alert("Pooja ❤️ मैं आज भी सिर्फ तुम्हारा हूँ… और इंतज़ार कर रहा हूँ… ");
+}
+
+// Create Floating Hearts
+setInterval(function(){
+  var heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(function(){
+    heart.remove();
+  }, 8000);
+}, 500);
+</script>
+
+</body>
+</html>
